@@ -2,7 +2,7 @@
 
 이 페이지는 GitHub Actions를 사용하여 **5분마다 자동 갱신**됩니다.
 
-마지막 업데이트: **📅 2026-11-30 08:59:58**
+마지막 업데이트: **📅 2026-11-30 21:59:19**
 
 ---
 
@@ -35,15 +35,15 @@
 
 ### 🔹 #K디지털트레이닝 검색 결과
 - [<b>K디지털트레이닝</b> 국비 무료 수강 조건과 훈련장려금 신청](https://blog.naver.com/skyhsf/224497720106)
-- [<b>K</b>-<b>디지털 트레이닝</b> AI 캠퍼스란? 국비지원 AI 교육부터 신청 방법까지](https://blog.naver.com/exchange_/224491870680)
-- [<b>K</b>-<b>디지털 트레이닝</b> 신청 방법｜국민내일배움카드로 듣는 조건, 훈련....](https://blog.naver.com/hellossun0612/224488791880)
+- [<b>K</b>-<b>디지털 트레이닝</b>, 내일배움카드로 어떻게 신청하나요?](https://blog.naver.com/infodamoab/224492617649)
+- [<b>K디지털트레이닝</b> 뜻과 신청방법, 일반 국비와 차이는?](https://blog.naver.com/edu_kdt/224483051242)
 
 ### 🔹 #우리에프아이에스 검색 결과
 - [<b>우리에프아이에스</b>(<b>우리</b>FIS)｜2026년 하반기 보험사업 부문 경력 채용,....](https://blog.naver.com/ddodo9090/224449594256)
-- [대표는 바뀌어도 출신은 그대로…<b>우리</b>금융 순혈주의 인사 관행 도....](https://blog.naver.com/8hakgun_/224498494251)
 - [노동일보 &lt;뉴스&gt; <b>우리</b>FIS, 연말 맞아 장애 아동·청소년과 따뜻함 나....](https://blog.naver.com/nodongilbo/224497967123)
+- [<b>우리</b>WON 청년 IT 아카데미｜금융IT·AI 600시간 교육·지원금 총정리](https://blog.naver.com/smilenaso/224401636834)
 
 ### 🔹 #글로벌소프트웨어캠퍼스 검색 결과
 - [인천<b>글로벌</b><b>캠퍼스</b> 입학 준비, 지원 전 꼭 확인할 3가지｜전공·내신....](https://blog.naver.com/thehaimuhak/224483450336)
 - [2027년 봄학기 아직 지원 가능! 송도 인천<b>글로벌</b><b>캠퍼스</b> 미국대학교 3....](https://blog.naver.com/uhak_donghaeng/224494622433)
-- [판교테크노밸리 사무실 임대, 스타트업<b>캠퍼스</b>·<b>글로벌</b>R&amp;D센터에 우....](https://blog.naver.com/museo1004/224484890237)
+- [[IT Trend] AI가 내 대출을 거절했다면, 그 이유를 들을 수 있을까?](https://blog.naver.com/globalsoftwarecampus/224498102245)
