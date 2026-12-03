@@ -2,7 +2,7 @@
 
 이 페이지는 GitHub Actions를 사용하여 **5분마다 자동 갱신**됩니다.
 
-마지막 업데이트: **📅 2026-12-02 08:04:13**
+마지막 업데이트: **📅 2026-12-03 10:05:56**
 
 ---
 
@@ -19,9 +19,9 @@
 ## 📝 최근 블로그 검색 결과
 
 ### 🔹 #우리FIS아카데미 검색 결과
-- [[정책·산업 심층 취재] 남양주시, 대한민국 AI 수도 선언! 글로벌 AI ....](https://blog.naver.com/hitman94/224501152582)
 - [[IT Trend] AI가 내 대출을 거절했다면, 그 이유를 들을 수 있을까?](https://blog.naver.com/globalsoftwarecampus/224498102245)
 - [<b>우리</b>금융그룹 모바일센터 설치 방법과 <b>우리</b>WON뱅킹 차이, 계열사 6곳....](https://blog.naver.com/rarara412/224424916427)
+- [왕숙 <b>우리</b>금융 AI 디지털 유니버스, 착공 언제?](https://blog.naver.com/shimwom/224441100826)
 
 ### 🔹 #우리FISA 검색 결과
 - [[IT Trend] AI가 내 대출을 거절했다면, 그 이유를 들을 수 있을까?](https://blog.naver.com/globalsoftwarecampus/224498102245)
@@ -31,19 +31,19 @@
 ### 🔹 #AI엔지니어링 검색 결과
 - [2027년 <b>AI</b> 활용 능력의 차이는 여기서 갈린다? 하네스 <b>엔지니어링</b>이란....](https://blog.naver.com/chinggiskhan1/224500023675)
 - [하네스 <b>엔지니어링</b>(Harness Engineering) 뜻: <b>AI</b> 에이전트 작동 원리와 컨....](https://blog.naver.com/haeniv_v/224496748683)
-- [프롬프트 <b>엔지니어링</b>, 컨텍스트 <b>엔지니어링</b>, 하네스 <b>엔지니어링</b>이....](https://blog.naver.com/nabilera1/224490606955)
+- [[<b>AI</b>-POT 1급 독학도전기 ③] PART 03 프롬프트 <b>엔지니어링</b> 총정리｜직접 ....](https://blog.naver.com/nuskinprovo/224500875670)
 
 ### 🔹 #K디지털트레이닝 검색 결과
-- [<b>K디지털트레이닝</b> 국비 무료 수강 조건과 훈련장려금 신청](https://blog.naver.com/skyhsf/224497720106)
 - [<b>K</b>-<b>디지털 트레이닝</b>, 내일배움카드로 어떻게 신청하나요?](https://blog.naver.com/infodamoab/224492617649)
-- [[정부지원금·정책] 국비지원 <b>K</b>-<b>디지털 트레이닝</b>(KDT) 신청 방법 및 훈....](https://blog.naver.com/tess741/224483560557)
+- [<b>K디지털트레이닝</b> 국비 무료 수강 조건과 훈련장려금 신청](https://blog.naver.com/skyhsf/224497720106)
+- [<b>K디지털트레이닝</b> 신청방법, 비전공자도 AI·IT 교육을 받을 수 있을까....](https://blog.naver.com/mentor_school/224486323117)
 
 ### 🔹 #우리에프아이에스 검색 결과
 - [<b>우리에프아이에스</b>(<b>우리</b>FIS)｜2026년 하반기 보험사업 부문 경력 채용,....](https://blog.naver.com/ddodo9090/224449594256)
-- [<b>우리</b>WON 청년 IT 아카데미｜금융IT·AI 600시간 교육·지원금 총정리](https://blog.naver.com/smilenaso/224401636834)
+- [주식이전 뜻, <b>우리</b>은행 위에 <b>우리</b>금융지주를 세운 절차와 주식교환 ....](https://blog.naver.com/thindul/224501928914)
 - [노동일보 &lt;뉴스&gt; <b>우리</b>FIS, 연말 맞아 장애 아동·청소년과 따뜻함 나....](https://blog.naver.com/nodongilbo/224497967123)
 
 ### 🔹 #글로벌소프트웨어캠퍼스 검색 결과
-- [[IT Trend] AI가 내 대출을 거절했다면, 그 이유를 들을 수 있을까?](https://blog.naver.com/globalsoftwarecampus/224498102245)
-- [2027년 봄학기 아직 지원 가능! 송도 인천<b>글로벌</b><b>캠퍼스</b> 미국대학교 3....](https://blog.naver.com/uhak_donghaeng/224494622433)
 - [인천<b>글로벌</b><b>캠퍼스</b> 입학 준비, 지원 전 꼭 확인할 3가지｜전공·내신....](https://blog.naver.com/thehaimuhak/224483450336)
+- [2027년 봄학기 아직 지원 가능! 송도 인천<b>글로벌</b><b>캠퍼스</b> 미국대학교 3....](https://blog.naver.com/uhak_donghaeng/224494622433)
+- [송도<b>글로벌</b><b>캠퍼스</b> 한국유타대학교 전공 완벽 정리, 나에게 맞는 학....](https://blog.naver.com/englishus/224488190680)
