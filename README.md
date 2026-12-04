@@ -2,7 +2,7 @@
 
 이 페이지는 GitHub Actions를 사용하여 **5분마다 자동 갱신**됩니다.
 
-마지막 업데이트: **📅 2026-12-04 15:50:28**
+마지막 업데이트: **📅 2026-12-04 22:45:36**
 
 ---
 
@@ -30,13 +30,13 @@
 
 ### 🔹 #AI엔지니어링 검색 결과
 - [2027년 <b>AI</b> 활용 능력의 차이는 여기서 갈린다? 하네스 <b>엔지니어링</b>이란....](https://blog.naver.com/chinggiskhan1/224500023675)
-- [구글 하네스 <b>엔지니어링</b> 개념과 <b>AI</b> 성능 개선법](https://blog.naver.com/yerin0n_off/224504333728)
 - [[<b>AI</b>-POT 1급 독학도전기 ③] PART 03 프롬프트 <b>엔지니어링</b> 총정리｜직접 ....](https://blog.naver.com/nuskinprovo/224500875670)
+- [하네스 <b>엔지니어링</b>(Harness Engineering) 뜻: <b>AI</b> 에이전트 작동 원리와 컨....](https://blog.naver.com/haeniv_v/224496748683)
 
 ### 🔹 #K디지털트레이닝 검색 결과
 - [<b>K</b>-<b>디지털 트레이닝</b> 신청 방법｜국민내일배움카드로 듣는 조건, 훈련....](https://blog.naver.com/hellossun0612/224488791880)
-- [<b>K</b>-<b>디지털 트레이닝</b>, 내일배움카드로 어떻게 신청하나요?](https://blog.naver.com/infodamoab/224492617649)
 - [<b>K디지털트레이닝</b> 국비 무료 수강 조건과 훈련장려금 신청](https://blog.naver.com/skyhsf/224497720106)
+- [<b>K</b>-<b>디지털 트레이닝</b>, 내일배움카드로 어떻게 신청하나요?](https://blog.naver.com/infodamoab/224492617649)
 
 ### 🔹 #우리에프아이에스 검색 결과
 - [<b>우리에프아이에스</b> <b>우리</b>금융그룹 2026 신입사원 수시채용 IT 개발 운....](https://blog.naver.com/potato-9713/224503996225)
