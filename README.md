@@ -2,7 +2,7 @@
 
 이 페이지는 GitHub Actions를 사용하여 **5분마다 자동 갱신**됩니다.
 
-마지막 업데이트: **📅 2026-12-06 01:55:04**
+마지막 업데이트: **📅 2026-12-06 09:30:42**
 
 ---
 
@@ -19,8 +19,8 @@
 ## 📝 최근 블로그 검색 결과
 
 ### 🔹 #우리FIS아카데미 검색 결과
-- [[IT Trend] AI가 내 대출을 거절했다면, 그 이유를 들을 수 있을까?](https://blog.naver.com/globalsoftwarecampus/224498102245)
 - [<b>우리</b>금융그룹 모바일센터 설치 방법과 <b>우리</b>WON뱅킹 차이, 계열사 6곳....](https://blog.naver.com/rarara412/224424916427)
+- [[IT Trend] AI가 내 대출을 거절했다면, 그 이유를 들을 수 있을까?](https://blog.naver.com/globalsoftwarecampus/224498102245)
 - [왕숙 <b>우리</b>금융 AI 디지털 유니버스, 착공 언제?](https://blog.naver.com/shimwom/224441100826)
 
 ### 🔹 #우리FISA 검색 결과
@@ -31,12 +31,12 @@
 ### 🔹 #AI엔지니어링 검색 결과
 - [2027년 <b>AI</b> 활용 능력의 차이는 여기서 갈린다? 하네스 <b>엔지니어링</b>이란....](https://blog.naver.com/chinggiskhan1/224500023675)
 - [[<b>AI</b>-POT 1급 독학도전기 ③] PART 03 프롬프트 <b>엔지니어링</b> 총정리｜직접 ....](https://blog.naver.com/nuskinprovo/224500875670)
-- [하네스 <b>엔지니어링</b>(Harness Engineering) 뜻: <b>AI</b> 에이전트 작동 원리와 컨....](https://blog.naver.com/haeniv_v/224496748683)
+- [구글 하네스 <b>엔지니어링</b> 개념과 <b>AI</b> 성능 개선법](https://blog.naver.com/yerin0n_off/224504333728)
 
 ### 🔹 #K디지털트레이닝 검색 결과
 - [<b>K디지털트레이닝</b> 처음인 구직자, 3D영상제작 전일제 수업을 따라갈 ....](https://blog.naver.com/eregimea43182/224503074377)
-- [[정부지원금·정책] 국비지원 <b>K</b>-<b>디지털 트레이닝</b>(KDT) 신청 방법 및 훈....](https://blog.naver.com/tess741/224483560557)
 - [<b>K디지털트레이닝</b> 국비 무료 수강 조건과 훈련장려금 신청](https://blog.naver.com/skyhsf/224497720106)
+- [<b>K</b>-<b>디지털 트레이닝</b>이란? 훈련 과정과 지원 조건 알아보기](https://blog.naver.com/tbnmaoasc377/224503217160)
 
 ### 🔹 #우리에프아이에스 검색 결과
 - [<b>우리에프아이에스</b> <b>우리</b>금융그룹 2026 신입사원 수시채용 IT 개발 운....](https://blog.naver.com/potato-9713/224503996225)
