@@ -2,7 +2,7 @@
 
 이 페이지는 GitHub Actions를 사용하여 **5분마다 자동 갱신**됩니다.
 
-마지막 업데이트: **📅 2026-12-16 05:54:35**
+마지막 업데이트: **📅 2026-12-16 16:20:38**
 
 ---
 
@@ -19,8 +19,8 @@
 ## 📝 최근 블로그 검색 결과
 
 ### 🔹 #우리FIS아카데미 검색 결과
-- [<b>우리FIS</b> 면접 학원｜2026 신입 IT개발·운영·정보보안 예상 질문과 답....](https://blog.naver.com/0gam2023/224507530210)
 - [<b>우리</b>금융그룹 모바일센터 설치 방법과 <b>우리</b>WON뱅킹 차이, 계열사 6곳....](https://blog.naver.com/rarara412/224424916427)
+- [<b>우리FIS</b> 면접 학원｜2026 신입 IT개발·운영·정보보안 예상 질문과 답....](https://blog.naver.com/0gam2023/224507530210)
 - [[<b>우리</b>WON 청년 IT <b>아카데미</b>] 2주차 학습일지 (08/31~09/04) | JavaScript, 금융....](https://blog.naver.com/benny_lee_0714/224507574912)
 
 ### 🔹 #우리FISA 검색 결과
@@ -34,8 +34,8 @@
 - [컨텍스트 <b>엔지니어링</b> - 핵심 구성 요소와 4가지 설계 전략](https://blog.naver.com/agapeuni/224513123716)
 
 ### 🔹 #K디지털트레이닝 검색 결과
-- [<b>K디지털트레이닝</b> 훈련비 90% 지원 신청방법](https://blog.naver.com/howmuch_smartphone/224484067160)
 - [2026 <b>K</b>-<b>디지털 트레이닝</b> 수당 얼마나 받을까? 자격·횟수제한 총정리](https://blog.naver.com/with0608/224517768432)
+- [<b>K디지털트레이닝</b> 훈련비 90% 지원 신청방법](https://blog.naver.com/howmuch_smartphone/224484067160)
 - [국비지원 <b>K</b>-<b>디지털 트레이닝</b> 취업과 훈련수당 장려금 선발 기준 지....](https://blog.naver.com/myungs8/224506418084)
 
 ### 🔹 #우리에프아이에스 검색 결과
@@ -45,5 +45,5 @@
 
 ### 🔹 #글로벌소프트웨어캠퍼스 검색 결과
 - [송도 <b>글로벌</b><b>캠퍼스</b> 2027 봄학기 원서접수 마감 임박, 대학별 입학 일....](https://blog.naver.com/thehaimuhak/224509667307)
+- [[GSC Tip] AI가 다 해주는데, 나는 어디까지?](https://blog.naver.com/globalsoftwarecampus/224517193695)
 - [하남시, 美 카네기멜론대(CMU)와 교산 'AI혁신클러스터' <b>글로벌</b> 캠퍼....](https://blog.naver.com/yulri/224512092450)
-- [[GSC Tip]  내 구독료, 1년에 얼마?](https://blog.naver.com/globalsoftwarecampus/224510743725)
