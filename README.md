@@ -2,7 +2,7 @@
 
 이 페이지는 GitHub Actions를 사용하여 **5분마다 자동 갱신**됩니다.
 
-마지막 업데이트: **📅 2026-12-17 09:39:49**
+마지막 업데이트: **📅 2026-12-17 16:00:52**
 
 ---
 
@@ -25,7 +25,7 @@
 
 ### 🔹 #우리FISA 검색 결과
 - [<b>우리</b>에프아이에스 신입 정규직 채용｜금융 IT 개발·정보보안, 비전....](https://blog.naver.com/frog_tips/224507174422)
-- [<b>우리</b>FIS 신입 수시채용, 12월 9일 마감 이틀 뒤 바로 오프라인 필기](https://blog.naver.com/juhyung5611/224505527598)
+- [<b>우리</b>FIS 면접 학원｜2026 신입 IT개발·운영·정보보안 예상 질문과 답....](https://blog.naver.com/0gam2023/224507530210)
 - [[IT Trend] ‘피싱 위험’ 점수, 은행은 어떻게 판단할까?](https://blog.naver.com/globalsoftwarecampus/224520154120)
 
 ### 🔹 #AI엔지니어링 검색 결과
@@ -44,6 +44,6 @@
 - [2026 <b>우리에프아이에스</b> 신입 채용 &quot;금융권 취업을 IT 개발자로 도전한....](https://blog.naver.com/livefully0429/224507088106)
 
 ### 🔹 #글로벌소프트웨어캠퍼스 검색 결과
-- [[IT Trend] ‘피싱 위험’ 점수, 은행은 어떻게 판단할까?](https://blog.naver.com/globalsoftwarecampus/224520154120)
 - [송도 <b>글로벌</b><b>캠퍼스</b> 2027 봄학기 원서접수 마감 임박, 대학별 입학 일....](https://blog.naver.com/thehaimuhak/224509667307)
+- [[IT Trend] ‘피싱 위험’ 점수, 은행은 어떻게 판단할까?](https://blog.naver.com/globalsoftwarecampus/224520154120)
 - [하남시, 美 카네기멜론대(CMU)와 교산 'AI혁신클러스터' <b>글로벌</b> 캠퍼....](https://blog.naver.com/yulri/224512092450)
