@@ -2,7 +2,7 @@
 
 이 페이지는 GitHub Actions를 사용하여 **5분마다 자동 갱신**됩니다.
 
-마지막 업데이트: **📅 2026-12-18 08:46:03**
+마지막 업데이트: **📅 2026-12-18 15:21:53**
 
 ---
 
@@ -39,11 +39,11 @@
 - [<b>K디지털트레이닝</b> 훈련비 90% 지원 신청방법](https://blog.naver.com/howmuch_smartphone/224484067160)
 
 ### 🔹 #우리에프아이에스 검색 결과
+- [<b>우리</b>FIS 정규직 신입 채용! 평균연봉 7,067만원, 초봉·복지 총정리](https://blog.naver.com/dailyinfolab/224507604313)
 - [<b>우리에프아이에스</b> 신입 정규직 채용｜금융 IT 개발·정보보안, 비전....](https://blog.naver.com/frog_tips/224507174422)
 - [2026 <b>우리에프아이에스</b> 신입 채용 &quot;금융권 취업을 IT 개발자로 도전한....](https://blog.naver.com/livefully0429/224507088106)
-- [<b>우리</b>FIS 채용, 12월 9일 마감하고 이틀 뒤 코딩테스트](https://blog.naver.com/everewder/224507769671)
 
 ### 🔹 #글로벌소프트웨어캠퍼스 검색 결과
 - [송도 <b>글로벌</b><b>캠퍼스</b> 2027 봄학기 원서접수 마감 임박, 대학별 입학 일....](https://blog.naver.com/thehaimuhak/224509667307)
-- [[IT Trend] ‘피싱 위험’ 점수, 은행은 어떻게 판단할까?](https://blog.naver.com/globalsoftwarecampus/224520154120)
 - [인천<b>글로벌</b><b>캠퍼스</b> 대학별 전공 비교, 나에게 맞는 송도대학교는?](https://blog.naver.com/thehaimuhakvisa/224518799780)
+- [[GSC Tip]  내 구독료, 1년에 얼마?](https://blog.naver.com/globalsoftwarecampus/224510743725)
