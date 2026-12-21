@@ -2,7 +2,7 @@
 
 이 페이지는 GitHub Actions를 사용하여 **5분마다 자동 갱신**됩니다.
 
-마지막 업데이트: **📅 2026-12-21 03:11:48**
+마지막 업데이트: **📅 2026-12-21 10:25:16**
 
 ---
 
@@ -19,9 +19,9 @@
 ## 📝 최근 블로그 검색 결과
 
 ### 🔹 #우리FIS아카데미 검색 결과
-- [<b>우리FIS</b> 면접 학원｜2026 신입 IT개발·운영·정보보안 예상 질문과 답....](https://blog.naver.com/0gam2023/224507530210)
 - [왕숙 <b>우리</b>금융 AI 디지털 유니버스, 착공 언제?](https://blog.naver.com/shimwom/224441100826)
 - [<b>우리</b>금융그룹 모바일센터 설치 방법과 <b>우리</b>WON뱅킹 차이, 계열사 6곳....](https://blog.naver.com/rarara412/224424916427)
+- [<b>우리FIS</b> 면접 학원｜2026 신입 IT개발·운영·정보보안 예상 질문과 답....](https://blog.naver.com/0gam2023/224507530210)
 
 ### 🔹 #우리FISA 검색 결과
 - [<b>우리</b>FIS 면접 학원｜2026 신입 IT개발·운영·정보보안 예상 질문과 답....](https://blog.naver.com/0gam2023/224507530210)
@@ -29,14 +29,14 @@
 - [<b>우리</b>에프아이에스 신입 정규직 채용｜금융 IT 개발·정보보안, 비전....](https://blog.naver.com/frog_tips/224507174422)
 
 ### 🔹 #AI엔지니어링 검색 결과
+- [[<b>AI</b> Data Enginerring] <b>AI</b> 데이터 <b>엔지니어링</b> 및 평가 파이프라인 프로젝트....](https://blog.naver.com/jword_/224525326595)
 - [하네스 <b>엔지니어링</b>이란? <b>AI</b> 워크플로 만드는 법, 오픈<b>AI</b>·앤트로픽 사....](https://blog.naver.com/min99713/224514039321)
-- [<b>AI</b>를 극한까지 활용하는 법, 하네스 <b>엔지니어링</b> 완벽 가이드](https://blog.naver.com/intnblog/224515892739)
-- [컨텍스트 <b>엔지니어링</b> - 핵심 구성 요소와 4가지 설계 전략](https://blog.naver.com/agapeuni/224513123716)
+- [[엔트로픽 기초강의 시리즈] 03.<b>AI</b> 에이전트를 위한 효과적인 컨텍스....](https://blog.naver.com/datatracker/224520981825)
 
 ### 🔹 #K디지털트레이닝 검색 결과
 - [<b>K디지털트레이닝</b> 전액지원이라는데 30만원이 붙는 이유](https://blog.naver.com/happybluelf/224523394496)
 - [<b>K</b>-<b>디지털 트레이닝</b>, 국비로 배우는 <b>디지털</b> 과정 신청 전 계산표](https://blog.naver.com/jcym0509/224520419745)
-- [<b>K</b>-<b>디지털 트레이닝</b> AI 캠퍼스, 비전공자도 신청, 국비지원은?](https://blog.naver.com/ssdo14/224523026459)
+- [&quot;AI 교육 지원 2배 확대&quot; 2027년 <b>K</b>-<b>디지털 트레이닝</b> 신청 조건과 훈련수....](https://blog.naver.com/economicfreedom97/224518476168)
 
 ### 🔹 #우리에프아이에스 검색 결과
 - [<b>우리</b>FIS 정규직 신입 채용! 평균연봉 7,067만원, 초봉·복지 총정리](https://blog.naver.com/dailyinfolab/224507604313)
@@ -45,5 +45,5 @@
 
 ### 🔹 #글로벌소프트웨어캠퍼스 검색 결과
 - [송도 <b>글로벌</b><b>캠퍼스</b> 2027 봄학기 원서접수 마감 임박, 대학별 입학 일....](https://blog.naver.com/thehaimuhak/224509667307)
-- [인천<b>글로벌</b><b>캠퍼스</b> 대학별 전공 비교, 나에게 맞는 송도대학교는?](https://blog.naver.com/thehaimuhakvisa/224518799780)
 - [[외국대학 채용] 겐트대학교 <b>글로벌</b><b>캠퍼스</b> 박사후연구원 채용｜AI·....](https://blog.naver.com/dowoom2u/224524120576)
+- [인천<b>글로벌</b><b>캠퍼스</b> 대학별 전공 비교, 나에게 맞는 송도대학교는?](https://blog.naver.com/thehaimuhakvisa/224518799780)
