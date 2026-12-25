@@ -2,7 +2,7 @@
 
 이 페이지는 GitHub Actions를 사용하여 **5분마다 자동 갱신**됩니다.
 
-마지막 업데이트: **📅 2026-12-24 23:45:08**
+마지막 업데이트: **📅 2026-12-25 03:23:00**
 
 ---
 
@@ -40,10 +40,10 @@
 
 ### 🔹 #우리에프아이에스 검색 결과
 - [<b>우리에프아이에스</b> 신입 정규직 채용｜금융 IT 개발·정보보안, 비전....](https://blog.naver.com/frog_tips/224507174422)
-- [2026 <b>우리에프아이에스</b> 신입 채용 &quot;금융권 취업을 IT 개발자로 도전한....](https://blog.naver.com/livefully0429/224507088106)
 - [<b>우리</b>FIS 면접 학원｜2026 신입 IT개발·운영·정보보안 예상 질문과 답....](https://blog.naver.com/0gam2023/224507530210)
+- [2026 <b>우리에프아이에스</b> 신입 채용 &quot;금융권 취업을 IT 개발자로 도전한....](https://blog.naver.com/livefully0429/224507088106)
 
 ### 🔹 #글로벌소프트웨어캠퍼스 검색 결과
 - [송도 <b>글로벌</b><b>캠퍼스</b> 2027 봄학기 원서접수 마감 임박, 대학별 입학 일....](https://blog.naver.com/thehaimuhak/224509667307)
-- [[GSC Tip] 이력서 살리는 경험 정리 TIP 4](https://blog.naver.com/globalsoftwarecampus/224526315862)
 - [스마트스코어 플래티넘은 무엇을 평가할까, 삼성전자 서울 R&amp;D 캠퍼....](https://blog.naver.com/challenge671/224527926579)
+- [[GSC Tip] 이력서 살리는 경험 정리 TIP 4](https://blog.naver.com/globalsoftwarecampus/224526315862)
