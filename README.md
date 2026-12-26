@@ -2,7 +2,7 @@
 
 이 페이지는 GitHub Actions를 사용하여 **5분마다 자동 갱신**됩니다.
 
-마지막 업데이트: **📅 2026-12-26 08:17:34**
+마지막 업데이트: **📅 2026-12-26 14:55:43**
 
 ---
 
@@ -19,8 +19,8 @@
 ## 📝 최근 블로그 검색 결과
 
 ### 🔹 #우리FIS아카데미 검색 결과
-- [<b>우리</b>금융그룹 모바일센터 설치 방법과 <b>우리</b>WON뱅킹 차이, 계열사 6곳....](https://blog.naver.com/rarara412/224424916427)
 - [왕숙 <b>우리</b>금융 AI 디지털 유니버스, 착공 언제?](https://blog.naver.com/shimwom/224441100826)
+- [<b>우리</b>금융그룹 모바일센터 설치 방법과 <b>우리</b>WON뱅킹 차이, 계열사 6곳....](https://blog.naver.com/rarara412/224424916427)
 - [<b>우리FIS</b> 면접 학원｜2026 신입 IT개발·운영·정보보안 예상 질문과 답....](https://blog.naver.com/0gam2023/224507530210)
 
 ### 🔹 #우리FISA 검색 결과
@@ -30,8 +30,8 @@
 
 ### 🔹 #AI엔지니어링 검색 결과
 - [하네스 <b>엔지니어링</b>이란, <b>AI</b>에게 일 맡기는 환경 만드는 방법 3단계](https://blog.naver.com/wmchang/224525733898)
-- [<b>AI</b>를 극한까지 활용하는 법, 하네스 <b>엔지니어링</b> 완벽 가이드](https://blog.naver.com/intnblog/224515892739)
 - [[<b>AI</b>] 프롬프트 <b>엔지니어링</b>보다 중요한 하네스 <b>엔지니어링</b>(Harness Engine....](https://blog.naver.com/careerners/224524741231)
+- [[엔트로픽 기초강의 시리즈] 03.<b>AI</b> 에이전트를 위한 효과적인 컨텍스....](https://blog.naver.com/datatracker/224520981825)
 
 ### 🔹 #K디지털트레이닝 검색 결과
 - [<b>K디지털트레이닝</b> 전액지원이라는데 30만원이 붙는 이유](https://blog.naver.com/happybluelf/224523394496)
@@ -46,4 +46,4 @@
 ### 🔹 #글로벌소프트웨어캠퍼스 검색 결과
 - [송도 <b>글로벌</b><b>캠퍼스</b> 2027 봄학기 원서접수 마감 임박, 대학별 입학 일....](https://blog.naver.com/thehaimuhak/224509667307)
 - [스마트스코어 플래티넘은 무엇을 평가할까, 삼성전자 서울 R&amp;D 캠퍼....](https://blog.naver.com/challenge671/224527926579)
-- [[GSC Tip] 이력서 살리는 경험 정리 TIP 4](https://blog.naver.com/globalsoftwarecampus/224526315862)
+- [이화 AI 훈련센터, 협약기업 61곳이 노리는 변화는?](https://blog.naver.com/min6834/224528885645)
