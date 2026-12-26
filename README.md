@@ -2,7 +2,7 @@
 
 이 페이지는 GitHub Actions를 사용하여 **5분마다 자동 갱신**됩니다.
 
-마지막 업데이트: **📅 2026-12-26 02:01:04**
+마지막 업데이트: **📅 2026-12-26 08:17:34**
 
 ---
 
@@ -30,13 +30,13 @@
 
 ### 🔹 #AI엔지니어링 검색 결과
 - [하네스 <b>엔지니어링</b>이란, <b>AI</b>에게 일 맡기는 환경 만드는 방법 3단계](https://blog.naver.com/wmchang/224525733898)
-- [[<b>AI</b>] 프롬프트 <b>엔지니어링</b>보다 중요한 하네스 <b>엔지니어링</b>(Harness Engine....](https://blog.naver.com/careerners/224524741231)
 - [<b>AI</b>를 극한까지 활용하는 법, 하네스 <b>엔지니어링</b> 완벽 가이드](https://blog.naver.com/intnblog/224515892739)
+- [[<b>AI</b>] 프롬프트 <b>엔지니어링</b>보다 중요한 하네스 <b>엔지니어링</b>(Harness Engine....](https://blog.naver.com/careerners/224524741231)
 
 ### 🔹 #K디지털트레이닝 검색 결과
 - [<b>K디지털트레이닝</b> 전액지원이라는데 30만원이 붙는 이유](https://blog.naver.com/happybluelf/224523394496)
-- [2027년 <b>K</b>-<b>디지털트레이닝</b> 훈련장려금 월 최대 20만원 조건은? 자기부....](https://blog.naver.com/the_study_note/224528184152)
 - [<b>K</b>-<b>디지털 트레이닝</b> 신청 전 확인할 것, 내는 돈과 그만두면 생기는 ....](https://blog.naver.com/gksdudgns77/224531045661)
+- [2027년 <b>K</b>-<b>디지털트레이닝</b> 훈련장려금 월 최대 20만원 조건은? 자기부....](https://blog.naver.com/the_study_note/224528184152)
 
 ### 🔹 #우리에프아이에스 검색 결과
 - [<b>우리</b>FIS 정규직 신입 채용! 평균연봉 7,067만원, 초봉·복지 총정리](https://blog.naver.com/dailyinfolab/224507604313)
