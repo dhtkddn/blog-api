@@ -2,7 +2,7 @@
 
 이 페이지는 GitHub Actions를 사용하여 **5분마다 자동 갱신**됩니다.
 
-마지막 업데이트: **📅 2026-12-27 07:52:49**
+마지막 업데이트: **📅 2026-12-27 14:52:18**
 
 ---
 
@@ -21,7 +21,7 @@
 ### 🔹 #우리FIS아카데미 검색 결과
 - [왕숙 <b>우리</b>금융 AI 디지털 유니버스, 착공 언제?](https://blog.naver.com/shimwom/224441100826)
 - [<b>우리FIS</b> 면접 학원｜2026 신입 IT개발·운영·정보보안 예상 질문과 답....](https://blog.naver.com/0gam2023/224507530210)
-- [<b>우리 FIS 아카데미</b> (<b>우리</b> FlSA) AI 엔지니어링 17주 차 정리 및 회고](https://blog.naver.com/live_as_usual/224266016025)
+- [[<b>우리</b>WON 청년 IT <b>아카데미</b>] 2주차 학습일지 (08/31~09/04) | JavaScript, 금융....](https://blog.naver.com/benny_lee_0714/224507574912)
 
 ### 🔹 #우리FISA 검색 결과
 - [<b>우리</b>FIS 신입 수시채용, 12월 9일 마감 이틀 뒤 바로 오프라인 필기](https://blog.naver.com/juhyung5611/224505527598)
@@ -30,13 +30,13 @@
 
 ### 🔹 #AI엔지니어링 검색 결과
 - [하네스 <b>엔지니어링</b>이란, <b>AI</b>에게 일 맡기는 환경 만드는 방법 3단계](https://blog.naver.com/wmchang/224525733898)
-- [<b>AI 엔지니어링</b> 5단계 정리 프롬프트부터 그래프까지 완벽 이해](https://blog.naver.com/bigblock1009/224507973929)
 - [<b>AI</b> 에이전트란? 프롬프트·하네스·루프 <b>엔지니어링</b> 차이 쉽게 이해....](https://blog.naver.com/edenplanit/224454400907)
+- [2027년 <b>AI</b> 활용 능력의 차이는 여기서 갈린다? 하네스 <b>엔지니어링</b>이란....](https://blog.naver.com/chinggiskhan1/224500023675)
 
 ### 🔹 #K디지털트레이닝 검색 결과
 - [<b>K디지털트레이닝</b> 전액지원이라는데 30만원이 붙는 이유](https://blog.naver.com/happybluelf/224523394496)
 - [2027년 <b>K</b>-<b>디지털트레이닝</b> 훈련장려금 월 최대 20만원 조건은? 자기부....](https://blog.naver.com/the_study_note/224528184152)
-- [<b>K</b>-<b>디지털 트레이닝</b>, 국비로 배우는 <b>디지털</b> 과정 신청 전 계산표](https://blog.naver.com/jcym0509/224520419745)
+- [<b>K</b>-<b>디지털 트레이닝</b> 국비지원, 비전공자 신청 절차와 확인 사항](https://blog.naver.com/gidung_/224527890138)
 
 ### 🔹 #우리에프아이에스 검색 결과
 - [<b>우리</b>FIS 정규직 신입 채용! 평균연봉 7,067만원, 초봉·복지 총정리](https://blog.naver.com/dailyinfolab/224507604313)
