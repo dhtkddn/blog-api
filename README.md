@@ -2,7 +2,7 @@
 
 이 페이지는 GitHub Actions를 사용하여 **5분마다 자동 갱신**됩니다.
 
-마지막 업데이트: **📅 2026-12-29 23:44:33**
+마지막 업데이트: **📅 2026-12-30 03:44:20**
 
 ---
 
@@ -29,14 +29,14 @@
 - [금융 IT 취업을 준비한다면? 연말 구독료로 살피는 금융 데이터 분석](https://blog.naver.com/globalsoftwarecampus/224533712473)
 
 ### 🔹 #AI엔지니어링 검색 결과
-- [IR PPT 디자인 사례 | <b>AI 엔지니어링</b> 기업의 투자제안서 제작](https://blog.naver.com/bebranding/224518781847)
 - [<b>AI 엔지니어링</b>, 저는 프롬프트보다 평가 지표를 먼저 챙겨 봐요](https://blog.naver.com/cila10/224525814489)
 - [하네스 <b>엔지니어링</b>이란, <b>AI</b>에게 일 맡기는 환경 만드는 방법 3단계](https://blog.naver.com/wmchang/224525733898)
+- [IR PPT 디자인 사례 | <b>AI 엔지니어링</b> 기업의 투자제안서 제작](https://blog.naver.com/bebranding/224518781847)
 
 ### 🔹 #K디지털트레이닝 검색 결과
 - [2027년 <b>K</b>-<b>디지털트레이닝</b> 훈련장려금 월 최대 20만원 조건은? 자기부....](https://blog.naver.com/the_study_note/224528184152)
+- [⭐ 추천: 2027년 국민내일배움카드 달라지는 점, 비수도권 <b>K</b>-<b>디지털</b> ....](https://blog.naver.com/swcampus/224536368244)
 - [<b>K디지털트레이닝</b> 전액지원이라는데 30만원이 붙는 이유](https://blog.naver.com/happybluelf/224523394496)
-- [<b>K</b>-<b>디지털 트레이닝</b> 국비지원 AI 훈련 2027 총정리](https://blog.naver.com/1213ks_/224531864599)
 
 ### 🔹 #우리에프아이에스 검색 결과
 - [<b>우리</b>FIS 정규직 신입 채용! 평균연봉 7,067만원, 초봉·복지 총정리](https://blog.naver.com/dailyinfolab/224507604313)
