@@ -2,7 +2,7 @@
 
 이 페이지는 GitHub Actions를 사용하여 **5분마다 자동 갱신**됩니다.
 
-마지막 업데이트: **📅 2027-01-01 05:03:54**
+마지막 업데이트: **📅 2027-01-01 13:30:30**
 
 ---
 
@@ -19,8 +19,8 @@
 ## 📝 최근 블로그 검색 결과
 
 ### 🔹 #우리FIS아카데미 검색 결과
-- [왕숙 <b>우리</b>금융 AI 디지털 유니버스, 착공 언제?](https://blog.naver.com/shimwom/224441100826)
 - [<b>우리FIS</b> 면접 학원｜2026 신입 IT개발·운영·정보보안 예상 질문과 답....](https://blog.naver.com/0gam2023/224507530210)
+- [왕숙 <b>우리</b>금융 AI 디지털 유니버스, 착공 언제?](https://blog.naver.com/shimwom/224441100826)
 - [<b>우리 FIS 아카데미</b> (<b>우리</b> FlSA) AI 엔지니어링 17주 차 정리 및 회고](https://blog.naver.com/live_as_usual/224266016025)
 
 ### 🔹 #우리FISA 검색 결과
@@ -45,5 +45,5 @@
 
 ### 🔹 #글로벌소프트웨어캠퍼스 검색 결과
 - [송도 <b>글로벌</b><b>캠퍼스</b> 2027 봄학기 원서접수 마감 임박, 대학별 입학 일....](https://blog.naver.com/thehaimuhak/224509667307)
-- [2027년 기업이 원하는 AI 역량](https://blog.naver.com/globalsoftwarecampus/224536773406)
+- [AI 비서부터 AI 안경까지, 2026년 우리의 일상은 얼마나 달라졌을까?](https://blog.naver.com/globalsoftwarecampus/224538374490)
 - [노동일보 &lt;뉴스&gt; 삼성전자 서울 R&amp;D <b>캠퍼스</b>, 국내 최초 <b>글로벌</b> 스마트....](https://blog.naver.com/nodongilbo/224533285556)
