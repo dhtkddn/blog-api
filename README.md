@@ -2,7 +2,7 @@
 
 이 페이지는 GitHub Actions를 사용하여 **5분마다 자동 갱신**됩니다.
 
-마지막 업데이트: **📅 2027-01-01 13:30:30**
+마지막 업데이트: **📅 2027-01-01 20:57:49**
 
 ---
 
@@ -24,19 +24,19 @@
 - [<b>우리 FIS 아카데미</b> (<b>우리</b> FlSA) AI 엔지니어링 17주 차 정리 및 회고](https://blog.naver.com/live_as_usual/224266016025)
 
 ### 🔹 #우리FISA 검색 결과
-- [<b>우리</b>에프아이에스 신입 정규직 채용｜금융 IT 개발·정보보안, 비전....](https://blog.naver.com/frog_tips/224507174422)
 - [<b>우리</b>FIS 신입 수시채용, 12월 9일 마감 이틀 뒤 바로 오프라인 필기](https://blog.naver.com/juhyung5611/224505527598)
+- [<b>우리</b>에프아이에스 신입 정규직 채용｜금융 IT 개발·정보보안, 비전....](https://blog.naver.com/frog_tips/224507174422)
 - [금융 IT 취업을 준비한다면? 연말 구독료로 살피는 금융 데이터 분석](https://blog.naver.com/globalsoftwarecampus/224533712473)
 
 ### 🔹 #AI엔지니어링 검색 결과
 - [광주<b>AI</b>학원｜<b>AI엔지니어링</b> 국비 과정 시작할 때 선수과목이 꼭 필요....](https://blog.naver.com/kchunn/224538405678)
-- [하네스 <b>엔지니어링</b>이 뭘까요? <b>AI</b>에게 일 맡기는 틀](https://blog.naver.com/yoojihan0703/224536756485)
 - [<b>AI 엔지니어링</b>, 저는 프롬프트보다 평가 지표를 먼저 챙겨 봐요](https://blog.naver.com/cila10/224525814489)
+- [하네스 <b>엔지니어링</b>이 뭘까요? <b>AI</b>에게 일 맡기는 틀](https://blog.naver.com/yoojihan0703/224536756485)
 
 ### 🔹 #K디지털트레이닝 검색 결과
+- [내일배움카드 2027 달라지는 점, 비수도권 <b>K</b>-<b>디지털 트레이닝</b> 자부담 ....](https://blog.naver.com/swiri1212/224539854488)
 - [2027년 <b>K</b>-<b>디지털트레이닝</b> 훈련장려금 월 최대 20만원 조건은? 자기부....](https://blog.naver.com/the_study_note/224528184152)
-- [<b>K</b>-<b>디지털 트레이닝</b> 국비지원 AI 훈련 2027 총정리](https://blog.naver.com/1213ks_/224531864599)
-- [2027 <b>K</b>-<b>디지털 트레이닝</b> 훈련수당과 인기 과정 순위 훑어본 후기](https://blog.naver.com/suhyang1123/224535013028)
+- [⭐ 추천: 2027년 국민내일배움카드 달라지는 점, 비수도권 <b>K</b>-<b>디지털</b> ....](https://blog.naver.com/swcampus/224536368244)
 
 ### 🔹 #우리에프아이에스 검색 결과
 - [<b>우리</b>FIS 정규직 신입 채용! 평균연봉 7,067만원, 초봉·복지 총정리](https://blog.naver.com/dailyinfolab/224507604313)
@@ -46,4 +46,4 @@
 ### 🔹 #글로벌소프트웨어캠퍼스 검색 결과
 - [송도 <b>글로벌</b><b>캠퍼스</b> 2027 봄학기 원서접수 마감 임박, 대학별 입학 일....](https://blog.naver.com/thehaimuhak/224509667307)
 - [AI 비서부터 AI 안경까지, 2026년 우리의 일상은 얼마나 달라졌을까?](https://blog.naver.com/globalsoftwarecampus/224538374490)
-- [노동일보 &lt;뉴스&gt; 삼성전자 서울 R&amp;D <b>캠퍼스</b>, 국내 최초 <b>글로벌</b> 스마트....](https://blog.naver.com/nodongilbo/224533285556)
+- [인천<b>글로벌</b><b>캠퍼스</b> 한국조지메이슨대학교, 어떤 전공을 선택할 수 ....](https://blog.naver.com/globalgac/224537987119)
