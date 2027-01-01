@@ -2,7 +2,7 @@
 
 이 페이지는 GitHub Actions를 사용하여 **5분마다 자동 갱신**됩니다.
 
-마지막 업데이트: **📅 2026-12-31 23:58:26**
+마지막 업데이트: **📅 2027-01-01 05:03:54**
 
 ---
 
@@ -29,14 +29,14 @@
 - [금융 IT 취업을 준비한다면? 연말 구독료로 살피는 금융 데이터 분석](https://blog.naver.com/globalsoftwarecampus/224533712473)
 
 ### 🔹 #AI엔지니어링 검색 결과
+- [광주<b>AI</b>학원｜<b>AI엔지니어링</b> 국비 과정 시작할 때 선수과목이 꼭 필요....](https://blog.naver.com/kchunn/224538405678)
+- [하네스 <b>엔지니어링</b>이 뭘까요? <b>AI</b>에게 일 맡기는 틀](https://blog.naver.com/yoojihan0703/224536756485)
 - [<b>AI 엔지니어링</b>, 저는 프롬프트보다 평가 지표를 먼저 챙겨 봐요](https://blog.naver.com/cila10/224525814489)
-- [하네스 <b>엔지니어링</b>이란, <b>AI</b>에게 일 맡기는 환경 만드는 방법 3단계](https://blog.naver.com/wmchang/224525733898)
-- [<b>엔지니어링</b> 업무 자동화하는 <b>AI</b> 팀원 도입 시 보안·권한 체크 3단계](https://blog.naver.com/basket277/224534087770)
 
 ### 🔹 #K디지털트레이닝 검색 결과
-- [<b>K디지털트레이닝</b> 전액지원이라는데 30만원이 붙는 이유](https://blog.naver.com/happybluelf/224523394496)
 - [2027년 <b>K</b>-<b>디지털트레이닝</b> 훈련장려금 월 최대 20만원 조건은? 자기부....](https://blog.naver.com/the_study_note/224528184152)
 - [<b>K</b>-<b>디지털 트레이닝</b> 국비지원 AI 훈련 2027 총정리](https://blog.naver.com/1213ks_/224531864599)
+- [2027 <b>K</b>-<b>디지털 트레이닝</b> 훈련수당과 인기 과정 순위 훑어본 후기](https://blog.naver.com/suhyang1123/224535013028)
 
 ### 🔹 #우리에프아이에스 검색 결과
 - [<b>우리</b>FIS 정규직 신입 채용! 평균연봉 7,067만원, 초봉·복지 총정리](https://blog.naver.com/dailyinfolab/224507604313)
@@ -46,4 +46,4 @@
 ### 🔹 #글로벌소프트웨어캠퍼스 검색 결과
 - [송도 <b>글로벌</b><b>캠퍼스</b> 2027 봄학기 원서접수 마감 임박, 대학별 입학 일....](https://blog.naver.com/thehaimuhak/224509667307)
 - [2027년 기업이 원하는 AI 역량](https://blog.naver.com/globalsoftwarecampus/224536773406)
-- [인천<b>글로벌</b><b>캠퍼스</b> 한국조지메이슨대학교, 어떤 전공을 선택할 수 ....](https://blog.naver.com/globalgac/224537987119)
+- [노동일보 &lt;뉴스&gt; 삼성전자 서울 R&amp;D <b>캠퍼스</b>, 국내 최초 <b>글로벌</b> 스마트....](https://blog.naver.com/nodongilbo/224533285556)
